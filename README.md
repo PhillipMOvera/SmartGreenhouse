@@ -77,5 +77,5 @@ When starting a Sensor Node, you can list any of the following actuators (comma-
 ### Full Example
 To run a node with **everything**:
 ```bash
-java -cp target/classes com.smartfarm.sensor.SensorNode super_node GH_MAIN TEMP,HUM,SOIL,LIGHT,CO2 HEATER,FAN,WINDOW,SPRINKLER,LIGHT_CONTROL
+java -cp target/classes com.smartfarm.sensor.SensorNode super_node GH_MAIN TEMP,HUM,SOIL,LIGHT,CO2 HEATER,FAN,WINDOW,SPRINKLER,LIGHT
 ```
